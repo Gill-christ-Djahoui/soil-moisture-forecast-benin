@@ -9,6 +9,16 @@
 - NaN percentage: 0.000% for every hourly/daily variable at every site.
 - Problems: none.
 
+## Phase 8 — README and reproducibility
+
+- Added the English showcase `README.md` with data, method, measured results,
+  limitations, reproduction instructions, and placeholders for the author's
+  "What I learned" text and hardware video.
+- Added `src/run_all.py` to run fetch, features, baselines, training, evaluation,
+  quantization, and ESP32 export in sequence.
+- Problems: hardware timing and live video remain manual user tasks.
+- Verification: `python -m src.run_all` completed successfully end-to-end.
+
 ## Phase 7 — ESP32 firmware export
 
 - Added `src/export_for_esp32.py`.
