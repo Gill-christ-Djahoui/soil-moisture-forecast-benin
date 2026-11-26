@@ -9,6 +9,19 @@
 - NaN percentage: 0.000% for every hourly/daily variable at every site.
 - Problems: none.
 
+## Phase 4 — Baselines
+
+- Implemented train-only seasonal means and same-day persistence.
+- Test-period persistence MAE/RMSE:
+  Abomey-Calavi 0.029408/0.039463,
+  Parakou 0.028722/0.044597,
+  Kandi 0.022553/0.034382.
+- Test-period seasonal-mean MAE/RMSE:
+  Abomey-Calavi 0.064282/0.075297,
+  Parakou 0.055560/0.074881,
+  Kandi 0.058665/0.086383.
+- Problems: none.
+
 ## Phase 2 — Exploration
 
 - Executed `notebooks/01_exploration.ipynb` successfully.
