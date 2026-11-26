@@ -1,5 +1,6 @@
 # Python
 .venv/
+.venv_windows_blocked/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/

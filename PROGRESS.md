@@ -9,6 +9,25 @@
 - NaN percentage: 0.000% for every hourly/daily variable at every site.
 - Problems: none.
 
+## Phase 5 — Models and evaluation
+
+- Trained Linear Regression, Random Forest (validation-tuned max_depth), and Keras MLP
+  for Abomey-Calavi, Parakou, and Kandi.
+- Test MAE:
+  Abomey-Calavi linear 0.028999, random forest 0.032410, MLP 0.030995;
+  Parakou linear 0.029252, random forest 0.030714, MLP 0.034239;
+  Kandi linear 0.025310, random forest 0.035118, MLP 0.025977.
+- Cross-site South→North MAE with the Abomey-Calavi scaler:
+  linear 0.039342, random forest 0.026463, MLP 0.047628.
+- The linear model was selected for South→North reporting by lowest Abomey-Calavi validation MAE.
+- The 10% improvement target was not reached in Abomey-Calavi: the best learned
+  test MAE was 0.028999 versus persistence MAE 0.029408, an improvement of about 1.39%.
+- The small improvement is consistent with slowly changing soil moisture and persistence's strong 3-day baseline.
+- Saved `results/results_table.csv`, `results/results_table.md`,
+  `results/per_site_results.csv`, and `figures/forecast_vs_actual_2025.png`.
+- Problems: TensorFlow native DLL loading was blocked on native Windows; model
+  training and evaluation were completed in a Python 3.11 WSL `.venv`.
+
 ## Phase 4 — Baselines
 
 - Implemented train-only seasonal means and same-day persistence.
