@@ -9,6 +9,17 @@
 - NaN percentage: 0.000% for every hourly/daily variable at every site.
 - Problems: none.
 
+## Phase 7 — ESP32 firmware export
+
+- Added `src/export_for_esp32.py`.
+- Generated `firmware/esp32_inference/model_data.h` containing the 3,288-byte int8 model.
+- Generated `firmware/esp32_inference/test_data.h` with 10 consecutive already-scaled
+  Abomey-Calavi test inputs, Python int8-reference predictions, actual values,
+  input/output quantization parameters, and a 20th-percentile training threshold.
+- Alert threshold: 0.182133 m³/m³.
+- Added the Arduino inference sketch and flashing instructions.
+- Problems: hardware matching and inference timing require manual ESP32 testing.
+
 ## Phase 6 — LiteRT/TFLite compression
 
 - Converted the Abomey-Calavi MLP to float32 and full-int8 TFLite.
