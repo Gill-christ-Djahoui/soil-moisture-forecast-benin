@@ -9,3 +9,14 @@
 - NaN percentage: 0.000% for every hourly/daily variable at every site.
 - Problems: none.
 
+## Phase 2 — Exploration
+
+- Executed `notebooks/01_exploration.ipynb` successfully.
+- Saved four 150-DPI PNG figures:
+  `soil_moisture_timeseries.png`, `monthly_rainfall_climatology.png`,
+  `monthly_soil_moisture_climatology.png`, and `example_2023_rain_soil.png`.
+- Rainfall climatology is consistent with the project hypothesis:
+  Abomey-Calavi has main rainfall peaks in June and October, indicating two rainy seasons;
+  Kandi has one main peak in August.
+- Problems: none; coordinate/data pattern passed the Done when criterion.
+
