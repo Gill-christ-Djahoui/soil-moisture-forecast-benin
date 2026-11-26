@@ -1,0 +1,18 @@
+[
+  "sm0_7_lag_0",
+  "sm0_7_lag_1",
+  "sm0_7_lag_2",
+  "sm0_7_lag_3",
+  "sm0_7_lag_4",
+  "sm0_7_lag_5",
+  "sm0_7_lag_6",
+  "sm7_28_at_t",
+  "rain_sum_3",
+  "rain_sum_7",
+  "et0_at_t",
+  "et0_sum_7",
+  "temperature_at_t",
+  "humidity_at_t",
+  "doy_sin",
+  "doy_cos"
+]
