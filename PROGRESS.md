@@ -9,6 +9,16 @@
 - NaN percentage: 0.000% for every hourly/daily variable at every site.
 - Problems: none.
 
+## Phase 6 — LiteRT/TFLite compression
+
+- Converted the Abomey-Calavi MLP to float32 and full-int8 TFLite.
+- Float32 TFLite test MAE: 0.030995.
+- Int8 TFLite test MAE: 0.031836.
+- Int8 degradation versus float32: 2.716%.
+- Model sizes: float32 3.480 KB, int8 3.211 KB.
+- Done when criteria passed: int8 is below 10 KB and only 2.716% worse than float32.
+- Problems: none.
+
 ## Phase 5 — Models and evaluation
 
 - Trained Linear Regression, Random Forest (validation-tuned max_depth), and Keras MLP
